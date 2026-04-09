@@ -1,0 +1,21 @@
+services:
+  wechat:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: wechat-webvnc:test
+    container_name: wechat-webvnc
+    restart: unless-stopped
+    shm_size: 1gb
+    ports:
+      - "57601:6901"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - ./config:/config
+    networks:
+      trim-default:
+networks:
+  trim-default:
+    external: true

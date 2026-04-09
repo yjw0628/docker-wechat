@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openbox_menu xmlns="http://openbox.org/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://openbox.org/
+        file:///usr/share/openbox/menu.xsd">
+  <menu id="root-menu" label="Openbox 3">
+    <item label="WeChat" icon="/usr/local/share/wechat-container/weixin-logo.png">
+      <action name="Execute">
+        <execute>sh -c 'wmctrl -x -a wechat || /usr/bin/wechat --ozone-platform=wayland &amp;'</execute>
+      </action>
+    </item>
+  </menu>
+</openbox_menu>

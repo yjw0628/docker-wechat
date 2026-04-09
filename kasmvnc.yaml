@@ -1,0 +1,11 @@
+desktop:
+  resolution:
+    width: 1440
+    height: 900
+  allow_resize: true
+  pixel_depth: 16
+network:
+  interface: 0.0.0.0
+  websocket_port: 6901
+  ssl:
+    require_ssl: false
